@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tripti Rana | MBA Candidate, Marketing</title>
+<meta name="description" content="Tripti Rana is an MBA candidate specializing in Marketing, with internship experience in marketing, sales and CRM.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;500;600&display=swap">
+<style>
+:root{
+  --bg:#F2F8F5; --ink:#10222B; --muted:#4A606A; --card:#FFFFFF; --line:#D3E2DB;
+  --pink:#E4375B; --sun:#FFC93C; --on-pink:#FFFFFF;
+  --display:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0F1B21; --ink:#EAF3F0; --muted:#9DB3BB; --card:#17282F; --line:#2A3F48;
+    --pink:#FF6B8A; --sun:#FFD166; --on-pink:#10222B; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0F1B21; --ink:#EAF3F0; --muted:#9DB3BB; --card:#17282F; --line:#2A3F48;
+  --pink:#FF6B8A; --sun:#FFD166; --on-pink:#10222B; color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--pink);outline-offset:3px;border-radius:4px}
+.wrap{max-width:60rem;margin:0 auto;padding:0 1.25rem}
+header{display:flex;justify-content:space-between;align-items:center;padding:1.25rem 0}
+header strong{font:800 1.125rem var(--display)}
+nav{display:flex;gap:1.25rem;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:500;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+
+.hero{display:grid;gap:2.5rem;padding:3rem 0 4.5rem;grid-template-columns:1fr;align-items:center}
+@media(min-width:48rem){.hero{padding:5rem 0 6rem}}
+h1{font:800 clamp(3.2rem,11vw,6.5rem)/.92 var(--display);letter-spacing:-.035em;margin:0 0 1.5rem}
+.lede{font-size:1.25rem;max-width:32rem;color:var(--muted);margin:0 0 2rem}
+.btns{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.8rem 1.4rem;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--ink)}
+.btn.main{background:var(--pink);border-color:var(--pink);color:var(--on-pink)}
+.btn:hover{transform:translateY(-2px)}
+.btn{transition:transform .15s}
+
+/* shelf tag: the one memorable element */
+.tag{background:var(--sun);color:#10222B;border-radius:14px;padding:1.5rem 1.5rem 1.25rem;transform:rotate(-2.5deg);position:relative;box-shadow:0 10px 0 -2px var(--ink)}
+.tag::before{content:"";position:absolute;top:14px;right:18px;width:14px;height:14px;border-radius:50%;background:var(--bg);box-shadow:inset 0 0 0 2px #10222B}
+.tag h2{font:800 1.5rem/1.15 var(--display);margin:0 0 1rem;max-width:11rem}
+.tag ul{list-style:none;margin:0;padding:0;border-top:2px dashed #10222B}
+.tag li{padding:.55rem 0;border-bottom:2px dashed #10222B;font-weight:500;font-size:1rem}
+.tag li:last-child{border-bottom:0;padding-bottom:0}
+@keyframes drop{from{opacity:0;transform:translateY(-30px) rotate(4deg)}to{opacity:1;transform:rotate(-2.5deg)}}
+.tag{animation:drop .7s cubic-bezier(.2,.8,.3,1.2) both}
+@media(prefers-reduced-motion:reduce){.tag{animation:none}html{scroll-behavior:auto}.btn{transition:none}}
+
+section.row{display:grid;gap:1rem;padding:3rem 0;border-top:2px solid var(--line)}
+@media(min-width:48rem){section.row{grid-template-columns:12rem 1fr;gap:3rem}}
+section.row>h2{font:800 1.75rem/1.1 var(--display);letter-spacing:-.02em;margin:0}
+p{margin:0 0 1rem;max-width:40rem}
+.job h3{font:800 1.25rem/1.25 var(--display);margin:0}
+.job .where{color:var(--muted);margin:.15rem 0 1rem}
+.job ul,.plain{padding-left:1.1rem;margin:0}
+.job li,.plain li{margin-bottom:.6rem;max-width:40rem}
+.skills{display:grid;gap:1.25rem}
+@media(min-width:40rem){.skills{grid-template-columns:1fr 1fr}}
+.skills div{background:var(--card);border:2px solid var(--line);border-radius:12px;padding:1.1rem 1.25rem}
+.skills h3{font:800 1.05rem var(--display);margin:0 0 .35rem}
+.skills p{margin:0;color:var(--muted);font-size:1rem}
+.edu{display:grid;gap:1.25rem}
+.edu h3{font:800 1.15rem/1.3 var(--display);margin:0}
+.edu p{margin:0;color:var(--muted)}
+.contact a.big{font:800 clamp(1.4rem,5vw,2.4rem)/1.2 var(--display);letter-spacing:-.02em;word-break:break-word;text-decoration-thickness:4px;text-decoration-color:var(--pink);text-underline-offset:6px}
+footer{padding:2rem 0 3rem;color:var(--muted);font-size:.95rem;border-top:2px solid var(--line)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <strong>Tripti Rana</strong>
+    <nav aria-label="Sections">
+      <a href="#about">About</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <h1>Tripti Rana</h1>
+        <p class="lede">MBA candidate specializing in Marketing, with internship experience in marketing, sales and CRM.</p>
+        <div class="btns">
+          <a class="btn main" href="mailto:triptirana227@gmail.com">Email me</a>
+          <a class="btn" href="https://linkedin.com/in/tripti-rana" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+
+    <section class="row" id="about">
+      <h2>About</h2>
+      <div>
+        <p>I’m an MBA candidate specializing in Marketing, with a BBA and hands-on internship experience at a Maruti Suzuki dealership across marketing, sales and CRM.</p>
+        <p>I’m a quick learner who is detail-oriented, adaptable and comfortable working in a team. I enjoy understanding customer needs and supporting day-to-day business operations.</p>
+      </div>
+    </section>
+
+    <section class="row" id="experience">
+      <h2>Experience</h2>
+      <article class="job">
+        <h3>Marketing Intern</h3>
+        <p class="where">D.D. Motors, authorized Maruti Suzuki dealership, Dehradun</p>
+        <ul>
+          <li>Spent a summer across the Marketing, Sales and CRM departments of the dealership.</li>
+          <li>Wrote a detailed project report on the marketing strategy of Maruti Suzuki, covering showroom promotions, customer behavior, sales trends, dealership-level marketing and the vehicle sales process.</li>
+          <li>Supported the CRM team by maintaining customer records, handling queries and studying customer buying behavior to improve satisfaction.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="row" id="skills">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div><h3>Marketing and CRM</h3><p>Customer behavior analysis, marketing strategy, CRM support, SEO</p></div>
+        <div><h3>Tools</h3><p>Microsoft Word, Excel and PowerPoint, Power BI</p></div>
+        <div><h3>Communication</h3><p>Strong verbal communication, teamwork, interpersonal skills</p></div>
+        <div><h3>Operations</h3><p>Handling customer queries, organizing reports, day-to-day business support</p></div>
+      </div>
+    </section>
+
+    <section class="row" id="education">
+      <h2>Education</h2>
+      <div class="edu">
+        <div><h3>MBA, Marketing</h3><p>Currently pursuing</p></div>
+        <div><h3>Bachelor of Business Administration</h3><p>Uttaranchal University, Dehradun, 2022 to 2025, CGPA 8.74</p></div>
+        <div><h3>Class XII, CBSE</h3><p>Gayatri Vidya Peeth, Haridwar, 2022, 89.2%</p></div>
+      </div>
+    </section>
+
+    <section class="row" id="beyond">
+      <h2>Beyond the classroom</h2>
+      <ul class="plain">
+        <li>Governor’s Award in Scouting and Guiding</li>
+        <li>Certificates in Research Methodology, Business Intelligence and leadership skills</li>
+        <li>I paint and sketch in my free time</li>
+      </ul>
+    </section>
+
+    <section class="row contact" id="contact">
+      <h2>Contact</h2>
+      <div>
+        <p>To connect or talk about opportunities, write to me.</p>
+        <p><a class="big" href="mailto:triptirana227@gmail.com">triptirana227@gmail.com</a></p>
+        <p><a href="https://linkedin.com/in/tripti-rana" rel="noopener">linkedin.com/in/tripti-rana</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>© Tripti Rana</footer>
+</div>
+</body>
+</html>
